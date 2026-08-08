@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form</title>
+</head>
+<body>
+    <form>
+    <table border="5" width="600px" height="500px">
+        <thead>
+            <tr>
+                <th colspan="2"><center>Pizza shop 2.0</center></th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>
+                    <label for="nm">Name</label>
+                </td>
+                <td>
+                    <input type="text" placeholder="Enter the Name" id="nm" size="30"> 
+                </td>
+            </tr>
+            <tr>
+                <td>Pizza Topping</td>
+                <td>
+                    <input type="radio" name="topping" id="sp">
+                    <label for="sp">Supreme</label>
+                    <br><br>
+                    <input type="radio" name="topping" id="vg">
+                    <label for="vg">Vegetarian</label>
+                    <br><br>
+                    <input type="radio" name="topping" id="hw">
+                    <label for="hw">HAwaiian</label>
+                    <br><br>
+                </td>
+            </tr>
+            <tr>
+                <td>Pizza Sauce</td>
+                <td>
+                    <label for="">Pizza Suuce</label>
+                    <select name="" id="">
+                      <option value="">Tomato</option>
+                      <option value="">soy</option>
+                      <option value="">BBQ</option>
+                      <option value="">Mayo</option>
+                      <option value="" selected hidden>Choose your sauce </option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td>optional Extras</td>
+                <td> 
+                    <label for="ec">Extra cheese</label>
+                    <input  type="checkbox" id="ec">
+                    <label for="geb">Gluten Free Base</label>
+                    <input  type="checkbox" id="geb">
+                </td>
+            </tr>    
+            <tr>
+                <td colspan="2">Delivery Instructions:</td>
+            </tr>
+            <tr>
+                <td colspan="2">
+                    <textarea name="" id="" rows="4" cols="80"></textarea>
+                </td>
+            </tr>
+            <tr>
+               <td colspan="2"> 
+                <input type="button" value="Send my order">
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    </form>
+</body>
+</html>

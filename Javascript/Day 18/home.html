@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="h-screen w-full bg-[url(./image.png)] bg-cover bg-center bg-no-repeat">
+    <form id="myform">
+        <div class="container mx-auto p-4 max-w-xl">
+
+            <div class="flex flex-row justify-between items-center mb-6">
+                <h1 class="text-4xl text-dark drop-shadow-md">Welcome to VIZ</h1>
+                <button type="button"
+                    class="bg-blue-600 text-white font-medium text-sm px-5 py-2.5 rounded-lg hover:bg-blue-700 focus:ring-4 focus:ring-blue-300 transition-colors cursor-pointer"
+                    onclick="logout()">
+                    Logout
+                </button>
+            </div>
+
+            <h1 class="text-4xl text-center mb-6 text-dark drop-shadow-md">Employee Details</h1>
+
+            <div class="flex flex-col gap-4">
+
+                <div class="flex flex-row gap-4">
+                    <div class="flex-1">
+                        <input type="text" id="empid"
+                            class="w-full bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg px-4 py-2.5 outline-none placeholder:text-gray-400 focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                            placeholder="Employee Id" />
+                    </div>
+                    <div class="flex-1 flex flex-col gap-2">
+                        <input type="text" id="srid"
+                            class="w-full bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg px-4 py-2.5 outline-none placeholder:text-gray-400 focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                            placeholder="Search Id" />
+                        <button type="button"
+                            class="w-full bg-blue-600 text-white font-medium text-sm px-5 py-2.5 rounded-lg hover:bg-blue-700 focus:ring-4 focus:ring-blue-300 transition-colors cursor-pointer"
+                            onclick="Search()">
+                            Search
+                        </button>
+                    </div>
+                </div>
+
+
+                <input type="text" id="empname"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg px-4 py-2.5 outline-none placeholder:text-gray-400 focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                    placeholder="Employee name" />
+
+                <input type="text" id="empadd"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg px-4 py-2.5 outline-none placeholder:text-gray-400 focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                    placeholder="Employee Address" />
+
+                <input type="text" id="empdes"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg px-4 py-2.5 outline-none placeholder:text-gray-400 focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                    placeholder="Employee Designation" />
+
+                <input type="text" id="empexp"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg px-4 py-2.5 outline-none placeholder:text-gray-400 focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                    placeholder="Employee Experience" />
+
+                <input type="text" id="empsal"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg px-4 py-2.5 outline-none placeholder:text-gray-400 focus:border-blue-500 focus:ring-1 focus:ring-blue-500"
+                    placeholder="Employee Salary" />
+
+                <button type="button"
+                    class="mt-2 bg-blue-600 text-white font-medium text-sm px-5 py-2.5 rounded-lg hover:bg-blue-700 focus:ring-4 focus:ring-blue-300 transition-colors cursor-pointer w-full"
+                    onclick="Employee()">
+                    Add Employee
+                </button>
+            </div>
+        </div>
+    </form>
+</body>
+<script src="./home.js"></script>
+
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="flex justify-center items-center min-h-screen bg-gray-50">
+
+    <div class="w-full max-w-sm bg-white p-6 border border-gray-200 rounded-xl shadow-md">
+        <form action="#">
+            <h5 class="text-3xl text-center font-bold text-gray-900 mb-6">Login</h5>
+
+            <div class="mb-4">
+                <input type="text" id="Uname"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg w-full px-4 py-2.5 outline-none placeholder:text-gray-400"
+                    placeholder="Username" required />
+            </div>
+
+            <div class="mb-6">
+                <input type="password" id="Uname"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg  w-full px-4 py-2.5 outline-none placeholder:text-gray-400"
+                    placeholder="•••••••••" required />
+            </div>
+
+            <button type="button"
+                class="w-full bg-blue-600 text-white font-medium text-sm px-5 py-2.5 rounded-lg hover:bg-blue-700 focus:ring-4 focus:ring-blue-300 transition-colors cursor-pointer"
+                onclick="login()">
+                Login
+            </button>
+        </form>
+    </div>
+
+</body>
+<script src="./login.js"></script>
+
+</html>

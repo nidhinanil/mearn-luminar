@@ -1,0 +1,328 @@
+*{
+    margin: 0; padding: 0; 
+    font-family: "Google Sans", sans-serif;
+}
+
+.logo{
+    width: 100px;
+    margin: 10px;
+}
+
+.navbar{
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    
+}
+
+header{
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+ul li{
+    display: inline;
+    margin: 10px;
+    padding: 10px;
+}
+
+ul li a{
+    color:blue;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+ul li a:hover{
+    text-shadow: 2px 4px 6px black;
+}
+
+.main{
+    background-image: url(./images/bg.jpg);
+    display: flex;
+    width: 100%;
+    height: 800px;
+    justify-content: space-around;
+
+}
+
+.intro{
+    margin-top: 120px;
+    margin-left: 80px;
+}
+
+.intro span{
+    color: blueviolet;
+    font-size: 40px;
+}
+
+pre{
+    text-decoration: underline;
+}
+
+.intro h2{ 
+    margin: 5px ;
+}
+
+h3{
+    margin: 30px;
+    text-align: center;
+}
+
+.gallery{
+    width: 900px;
+    height: 500px;
+    border-radius: 50px;
+    box-shadow: 2px 4px 6px blueviolet;
+    margin-left: 300px;
+    padding: 10px;
+
+}
+
+.gallery img{
+    width: 400px;
+    cursor: pointer;
+    padding: 10px;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+.gallery :hover{
+      scale: 1.1;
+}
+
+/* From Uiverse.io by dylanharriscameron */ 
+.card {
+  position: relative;
+  width: 250px;
+  height: 300px;
+  padding: 10px;
+  border-radius: 14px;
+  z-index: 1111;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 20px 20px 60px #bebebe, -20px -20px 60px #ffffff;
+  padding: 10px;
+}
+
+.bg {
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  width: 250px;
+  height: 300px;
+  padding: 10px;
+  z-index: 2;
+  background: rgba(255, 255, 255, .95);
+  backdrop-filter: blur(24px);
+  border-radius: 10px;
+  overflow: hidden;
+  outline: 2px solid white;
+  padding: 10px;
+}
+
+.blob {
+  position: absolute;
+  z-index: 1;
+  top: 50%;
+  left: 50%;
+  width: 250px;
+  height: 300px;
+  padding: 10px;
+  border-radius: 50%;
+  background-color: #ff0000;
+  opacity: 1;
+  filter: blur(12px);
+  animation: blob-bounce 5s infinite ease;
+  padding: 10px;
+}
+
+@keyframes blob-bounce {
+  0% {
+    transform: translate(-100%, -100%) translate3d(0, 0, 0);
+  }
+
+  25% {
+    transform: translate(-100%, -100%) translate3d(100%, 0, 0);
+  }
+
+  50% {
+    transform: translate(-100%, -100%) translate3d(100%, 100%, 0);
+  }
+
+  75% {
+    transform: translate(-100%, -100%) translate3d(0, 100%, 0);
+  }
+
+  100% {
+    transform: translate(-100%, -100%) translate3d(0, 0, 0);
+  }
+}
+
+.box img{
+    width: 150px;
+    height: 150px;
+}
+
+.box h5{
+    text-align: center;
+    text-decoration: underline;
+    color: firebrick;
+    padding: 5px;
+}
+
+.box p{
+    flex-wrap: wrap;
+    text-align: justify;
+}
+
+.row{
+    display: flex;
+    justify-content: space-around;
+    padding: 5px;
+}
+
+/* From Uiverse.io by gharsh11032000 */ 
+.form-container {
+  width: 400px;
+  background: linear-gradient(#212121, #212121) padding-box,
+              linear-gradient(145deg, transparent 35%,#e81cff, #40c9ff) border-box;
+  border: 2px solid transparent;
+  padding: 32px 24px;
+  font-size: 14px;
+  font-family: inherit;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-sizing: border-box;
+  border-radius: 16px;
+}
+
+.form-container button:active {
+  scale: 0.95;
+}
+
+.form-container .form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.form-container .form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.form-container .form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #717171;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.form-container .form-group input {
+  width: 80%;
+  padding: 12px 16px;
+  border-radius: 8px;
+  color: #fff;
+  font-family: inherit;
+  background-color: transparent;
+  border: 1px solid #414141;
+}
+
+.form-container .form-group textarea {
+  width: 80%;
+  padding: 12px 16px;
+  border-radius: 8px;
+  resize: none;
+  color: #fff;
+  height: 96px;
+  border: 1px solid #414141;
+  background-color: transparent;
+  font-family: inherit;
+}
+
+.form-container .form-group input::placeholder {
+  opacity: 0.5;
+}
+
+.form-container .form-group input:focus {
+  outline: none;
+  border-color: #e81cff;
+}
+
+.form-container .form-group textarea:focus {
+  outline: none;
+  border-color: #e81cff;
+}
+
+.form-container .form-submit-btn {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  align-self: flex-start;
+  font-family: inherit;
+  color: #717171;
+  font-weight: 600;
+  width: 40%;
+  background: #313131;
+  border: 1px solid #414141;
+  padding: 12px 16px;
+  font-size: inherit;
+  gap: 8px;
+  margin-top: 8px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.form-container .form-submit-btn:hover {
+  background-color: #fff;
+  border-color: #fff;
+}
+
+
+.message{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn{
+  padding: 10px;
+  background-color: blueviolet;
+  color: #ffffff;
+  border-radius: 50px;
+  text-decoration: none;
+  margin-top: 10px;
+  display: inline-block;
+  margin-left: 20px;
+
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 20px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  box-shadow: inset 0 0 5px rgb(255, 0, 0); 
+  border-radius: 10px;
+}
+ 
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgb(247, 102, 160); 
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #8694de; 
+}

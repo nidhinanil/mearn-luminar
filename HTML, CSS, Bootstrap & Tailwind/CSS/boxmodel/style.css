@@ -1,0 +1,33 @@
+*{
+    margin-top: 500px;
+    float: left;
+}
+
+h1{
+    color: brown;
+    background-color: burlywood;
+    text-align: center;
+    padding: 50px;
+}
+
+div{
+    background-color: cadetblue;
+    width: 500px;
+    height: 500px;
+    margin-left: 100px;
+    padding: 10px;
+    border: 4px outset rgb(40, 40, 170);
+    float: left;
+    border:5px inset chocolate;
+}
+
+img{
+    width: 300px;
+    margin: 100px;
+    border-radius: 300px;
+    border:5px inset chocolate;
+}
+
+h2{
+    margin-bottom: 100px;
+}

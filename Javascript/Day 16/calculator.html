@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title> Calculator</title>
+
+</head>
+
+
+<body class="bg-violet-400 flex flex-col  justify-center items-center min-h-screen">
+
+        <h1 class="text-2xl font-bold mb-6 text-white">
+            Calculator
+        </h1>
+    <div class="bg-gray-800 p-5  w-80">
+
+        <input id="result" type="text" value="" class="w-full bg-white text-right text-3xl p-4 mb-4 rounded-lg">
+
+
+        <div class="grid grid-cols-4 gap-3">
+
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum(7)">7</button>
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum(8)">8</button>
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum(9)">9</button>
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum('*')" class="opt" >*</button>
+
+
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum(4)">4</button>
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum(5)">5</button>
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum(6)">6</button>
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum('-')" class="opt">-</button>
+
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum(1)">1</button>
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum(2)">2</button>
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum(3)">3</button>
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum('+')" class="opt">+</button>
+
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum(00)">00</button>
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum(0)">0</button>
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum(.)">.</button>
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="displaynum('/')" class="opt">/</button>
+        </div>
+        <div class="grid grid-cols-3 gap-3">
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="clearBox()">AC</button>
+            <button class="bg-dark-500 text-white p-4 rounded-lg" onclick="removeLastItem()">&#9003;</button>
+            <button class="bg-grey-200 text-white p-4 rounded-lg" onclick="evalutenum()">=</button>
+
+        </div>
+
+    </div>
+
+</body>
+
+,<script src="./script.js"></script>
+
+</html>

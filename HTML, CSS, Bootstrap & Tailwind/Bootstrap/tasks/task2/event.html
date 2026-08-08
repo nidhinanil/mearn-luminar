@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event</title>
+     <!-- Bootstrap -->
+     <!-- Css -->
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+     <!-- Jss -->
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+     <!--Font family  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hubot+Sans:ital,wght@0,200..900;1,200..900&family=Mona+Sans:ital,wght@0,200..900;1,200..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="Stylesheet" href="./style.css">
+
+</head>
+<body>
+
+       
+    <div class="container event border rounded p-4">
+         <div class="bg-dark text-center text-light mb-5 p-3 ">
+            <h2 >EVENT REGISTRATION FORM</h2>
+        </div >
+        <form>
+            <!-- row name -->
+            <div class="row mb-4 align-items-start">
+                <div class="col">
+                    <label>Name</label>
+                </div>
+            
+                <div class="col">
+                    <input type="text"  class="form-control">
+                    <p class="text-secondary">First Name</p>
+                </div>
+
+                <div class="col">
+                    <input type="text" class="form-control">
+                    <p class="text-secondary">Last Name</p>
+                </div>
+            </div>
+    
+              <!-- row company -->
+            <div class="row mb-4 align-items-start">
+                <div class="col">
+                    <label>Company</label>
+                </div>
+            
+                <div class="col">
+                    <input  type="text" class="form-control">
+    
+                </div>
+               </div>
+
+              <!-- row email -->
+            <div class="row mb-4 align-items-start">
+                <div class="col">
+                    <label>Email</label>
+                </div>
+            
+                <div class="col">
+                    <input type="email" class="form-control" placeholder="example@email.com">
+    
+                </div>
+                </div>
+
+              <!-- row Phone -->
+            <div class="row mb-4 align-items-start">
+                <div class="col">
+                    <label>Phone</label>
+                </div>
+            
+                <div class="col">
+                    <input type="text" class="form-control">
+                    <p class="text-secondary">Area code</p>
+                </div>
+                
+                <div class="col">
+                    <input type="number" class="form-control">
+                    <p class="text-secondary">Phone Number</p>
+                </div>
+            </div>
+
+              <!-- row subject -->
+            <div class="row mb-4 align-items-start">
+                <div class="col">
+                    <label for="sbj">Subject</label>
+                </div>
+            
+                <div class="col">
+                    <select id="sbj" name="" class="form-select">
+                        <option value="" selected hidden>Choose option</option>
+                        <option value="">SubjectA</option>
+                        <option value="">SubjectB</option>
+                        <option value="">SubjectC</option>
+                        <option value="">SubjectD</option>
+                    </select>
+                 </div>
+            </div>
+
+            <!-- row yes/no -->
+            <div class="row mb-4 align-items-start">
+                <div>
+                    <label>Are you an existing Customer?</label> 
+                </div>
+
+                <div>        
+                    <input type="radio" id="y" name="Customer">
+                    <label for="y">yes</label>
+                    <input type="radio" id="n" name="Customer">
+                    <label for="n">No</label>
+                </div>
+
+            </div>
+
+                        <!-- row button -->
+                        <div class="row mb-4 align-items-start">
+                            <div>
+                                <button type="submit" class="btn btn-danger mt-3">REGISTER</button>
+                            </div>
+                        </div>   
+
+        </form>
+    </div>
+
+ 
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- Html -->
+    <!-- ParentNode: Returns the parent node  of an elements -->
+    <div id="parent">
+        <div id="child">Parent</div>
+    </div>
+
+    <!-- childNodes : Return the nodelist of an elements -->
+    <ul id="divElmt">
+        <li>child</li>
+        <li>child</li>
+        <li>child</li>
+        <li>child</li>
+    </ul>
+
+    <!-- innerHtml - sets a context to HTML DOM -->
+
+    <div id="elmnt">
+        <p>Web development</p>
+    </div>
+
+    <!-- textContext : sets a text context to html dom -->
+    <div id="text">
+        <p>MEARN STACK</p>
+    </div>
+
+    <!-- Javascript code -->
+     <script>
+        const childElement = document.getElementById('child')
+        console.log(childElement);
+
+        const parentElement = childElement.parentNode
+        console.log(parentElement);
+
+        const parentElmnt = document.getElementById('divElmt')
+        console.log(parentElmnt);
+
+        const childElmnt = parentElmnt.childNodes
+        console.log(childElmnt);
+
+        const divElement = document.getElementById('elmnt')
+        console.log(divElement);
+        divElement.innerHTML=' <h1 style=color:blue>Luminar Technolab</h1> '
+
+        const textElmnt = document.getElementById('text');
+        console.log(textElmnt);
+        textElmnt.textContent='MEARN STACK WEB DEVELOPMENT'
+
+        </script>
+
+</body>
+
+</html>

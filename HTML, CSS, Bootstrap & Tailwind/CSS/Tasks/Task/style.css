@@ -1,0 +1,25 @@
+body{
+    background-color: black;
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-style: oblique;
+    text-align: center;
+
+.colors{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+ 
+.row{
+display: flex;
+justify-content: center;
+flex-direction: row;
+gap:14px;
+}
+
+.col{
+width:110px;
+height:180px;
+}

@@ -1,0 +1,17 @@
+body{
+    background: linear-gradient(90deg, #1fa2ff, #b721ff);
+    font-family: "Hubot Sans", sans-serif;
+    margin: 10px;
+    padding: 10px;
+}
+
+.event{
+width: 800px;
+background: white;
+}
+
+
+.event h2{
+width: 100%;
+
+}

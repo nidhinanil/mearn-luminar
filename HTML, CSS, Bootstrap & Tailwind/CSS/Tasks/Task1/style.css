@@ -1,0 +1,15 @@
+*{
+    margin: 10px;
+    padding: 0;
+}
+.begin{
+  text-align: center;  
+}
+.middle{
+    display: flex;
+    flex-direction: row;
+}
+.gal{
+     display: flex;
+    flex-direction: row;
+}

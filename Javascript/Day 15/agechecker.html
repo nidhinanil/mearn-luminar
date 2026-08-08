@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Age checker</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+</head>
+
+<body class="d-flex justify-content-center align-items-center">
+
+    <div class="p-5 mt-5 text-center bg-warning border border-dark rounded" style="max-width: 400px; width: 100%;">
+        
+        <h1 >Age Checker</h1>
+        <input type="number" id="AgeValue" class="form-control my-6">
+        <button onclick="agechecker()" class="btn btn-primary">Check</button>
+    </div>
+
+
+    <script>
+        function agechecker(){
+            const userAge=document.getElementById('AgeValue').value
+            console.log(userAge);
+            if(userAge>=18)
+        {
+            alert("you are eligible") 
+        }
+        else{
+            alert("you are not eligible")
+        }
+        }
+    </script>
+</body>
+
+</html>

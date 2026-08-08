@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooking Recipe</title>
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="./style.css">
+    <!-- favicon -->
+    <link rel="icon" href="https://png.pngtree.com/template/20191015/ourmid/pngtree-chef-abstract-kitchener-cooky-icon-logo-image_317353.jpg">
+    <!-- family fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+     <header>
+        <div id="head">
+            <h1>Cooking recipes</h1>
+            <input type="text" placeholder="Search your recipes">
+        </div>
+     </header>
+     <!-- banner -->
+      <video autoplay loop muted>
+        <source src="./8625-212638612_medium.mp4">
+      </video>
+     <!-- content -->
+      <section>
+        <h2 >Indian recipes</h2>
+     <div class="row">
+            <div class="col">
+                <h3>Maggi noodles</h3>
+                <img src="https://vegecravings.com/wp-content/uploads/2020/01/Vegetable-Masala-Maggi-Recipe-Step-By-Step-Instructions-scaled.jpg">
+                <ol>
+                 <li>Boil 1½ cups of water.</li>
+                 <li>Add the Maggi noodle cake.</li>
+                 <li>Add the tastemaker packet.</li>
+                 <li>Stir well.</li>
+                 <li>Cook for 2 minutes.</li>
+                 <li>Break the noodles gently.</li>
+                 <li>Cook for 1 more minute.</li>
+                 <li>Add butter if desired.</li>
+                 <li>Mix well.</li>
+                 <li>Serve hot.</li>
+                </ol>
+            </div>
+           <div class="col">
+          <h3>Poha</h3>
+          <img src="data:image/jpeg;base64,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" alt="Poha">
+          <ol>
+          <li>Wash 2 cups of poha and drain the water.</li>
+          <li>Heat 2 tsp oil in a pan.</li>
+          <li>Add mustard seeds and let them crackle.</li>
+          <li>Add curry leaves, chopped onion, and green chili.</li>
+          <li>Sauté until the onion turns soft.</li>
+          <li>Add turmeric powder and salt.</li>
+          <li>Add the soaked poha and mix gently.</li>
+          <li>Cook for 2–3 minutes on low heat.</li>
+          <li>Add lemon juice and chopped coriander leaves.</li>
+          <li>Serve hot.</li>
+         </ol>
+         </div>
+
+         <div class="col">
+         <h3>Upma</h3>
+         <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGvCSH8Jtdwtd5Wed24zhzsq6KXxc8Gb6dywulbbaHxg&s=10" alt="Upma">
+         <ol>
+         <li>Dry roast 1 cup of semolina (rava).</li>
+         <li>Heat 2 tsp oil in a pan.</li>
+         <li>Add mustard seeds and curry leaves.</li>
+         <li>Add chopped onion and green chili.</li>
+         <li>Sauté until the onion becomes soft.</li>
+         <li>Add 2½ cups of water and salt.</li>
+         <li>Bring the water to a boil.</li>
+         <li>Slowly add the roasted rava while stirring.</li>
+         <li>Cook for 3–5 minutes until thick.</li>
+         <li>Serve hot with coconut chutney.</li>
+         </ol>
+         </div>
+
+         <div class="col">
+         <h3>Lemon Rice</h3>
+         <img src="https://www.indianveggiedelight.com/wp-content/uploads/2023/03/lemon-rice-stovetop.jpg" alt="Lemon Rice">
+         <ol>
+         <li>Cook 2 cups of rice and let it cool.</li>
+         <li>Heat 2 tsp oil in a pan.</li>
+         <li>Add mustard seeds and curry leaves.</li>
+         <li>Add peanuts and fry until golden.</li>
+         <li>Add green chilies and turmeric powder.</li>
+         <li>Add salt to taste.</li>
+         <li>Mix in the cooked rice.</li>
+         <li>Squeeze one lemon over the rice.</li>
+         <li>Mix everything gently.</li>
+         <li>Serve warm.</li>
+         </ol>
+         </div>
+
+         <div class="col">
+         <h3>Vegetable Fried Rice</h3>
+         <img src="https://www.whiskaffair.com/wp-content/uploads/2018/11/Vegetable-Fried-Rice-2-3.jpg" alt="Vegetable Fried Rice">
+        <ol>
+        <li>Heat oil in a wok.</li>
+        <li>Add chopped garlic.</li>
+        <li>Add carrots, beans, and capsicum.</li>
+        <li>Stir-fry for 3 minutes.</li>
+        <li>Add cooked rice.</li>
+        <li>Add soy sauce.</li>
+        <li>Add pepper and salt.</li>
+        <li>Mix well on high flame.</li>
+        <li>Cook for 2 minutes.</li>
+        <li>Serve hot.</li>
+    </ol>
+</div>
+  </div>
+      <h2 >Italian recipes</h2>
+  <div class="row">
+
+    <div class="col">
+        <h3>Margherita Pizza</h3>
+        <img src="https://cdn.loveandlemons.com/wp-content/uploads/2023/07/margherita-pizza.jpg">
+        <ol>
+            <li>Preheat oven to 220°C.</li>
+            <li>Spread pizza sauce on the base.</li>
+            <li>Add mozzarella cheese.</li>
+            <li>Add tomato slices.</li>
+            <li>Place basil leaves on top.</li>
+            <li>Drizzle olive oil.</li>
+            <li>Bake for 15 minutes.</li>
+            <li>Remove from oven.</li>
+            <li>Slice the pizza.</li>
+            <li>Serve hot.</li>
+        </ol>
+    </div>
+
+    <div class="col">
+        <h3>Spaghetti</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDzbmBMWqRPMcPnHvdsnzshUQYYO_oPmIQGCVndvw4QYs4q9bviEmOn8BFk_sUh0xaOcbDvvIb639SAJ0VrMvknsrw5g1p6snkR_yhYIw&s=10">
+        <ol>
+            <li>Boil spaghetti until soft.</li>
+            <li>Drain the water.</li>
+            <li>Heat olive oil.</li>
+            <li>Add sliced garlic.</li>
+            <li>Add chili flakes.</li>
+            <li>Cook for 2 minutes.</li>
+            <li>Add spaghetti.</li>
+            <li>Mix well.</li>
+            <li>Sprinkle parsley.</li>
+            <li>Serve hot.</li>
+        </ol>
+    </div>
+
+    <div class="col">
+        <h3>Lasagna</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Lasagne_-_stonesoup.jpg">
+        <ol>
+            <li>Preheat the oven.</li>
+            <li>Grease the baking dish.</li>
+            <li>Layer pasta sheets.</li>
+            <li>Add meat sauce.</li>
+            <li>Add cheese.</li>
+            <li>Repeat the layers.</li>
+            <li>Top with mozzarella.</li>
+            <li>Bake for 40 minutes.</li>
+            <li>Cool for 10 minutes.</li>
+            <li>Serve warm.</li>
+        </ol>
+    </div>
+
+    <div class="col">
+        <h3>Risotto</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfFXOufURxHvO911NQabmEgffIGdIcrbnj5TbY5qrg7xY7UqT6inYjcVYYJziDY3N7qZJw96C_cnMpcE9-VvmUtK5U3tsard7ANnL4tg&s=10">
+        <ol>
+            <li>Heat butter in a pan.</li>
+            <li>Cook chopped onion.</li>
+            <li>Add Arborio rice.</li>
+            <li>Pour warm broth slowly.</li>
+            <li>Stir continuously.</li>
+            <li>Cook until creamy.</li>
+            <li>Add Parmesan cheese.</li>
+            <li>Mix well.</li>
+            <li>Season with pepper.</li>
+            <li>Serve hot.</li>
+        </ol>
+    </div>
+
+    <div class="col">
+        <h3>Tiramisu</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2SdqP1AapCnNMVhHbjV5zyFUMw-w98t9gryCk_Jxac5HusruVhMV4XCSsHxg3hm2vyUY_4cbeUk_JrmT9I9sPWOVS7SUQgGuZBPmNEg&s=10">
+        <ol>
+            <li>Dip ladyfingers in coffee.</li>
+            <li>Arrange in a dish.</li>
+            <li>Add mascarpone cream.</li>
+            <li>Repeat the layers.</li>
+            <li>Spread more cream.</li>
+            <li>Dust cocoa powder.</li>
+            <li>Refrigerate for 4 hours.</li>
+            <li>Cut into pieces.</li>
+            <li>Garnish with cocoa.</li>
+            <li>Serve chilled.</li>
+        </ol>
+    </div>
+
+</div>
+
+<h2>Arabic Recipes</h2>
+
+<div class="row">
+
+    <div class="col">
+        <h3>Shawarma</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2yhMT1viD6lQffwYs9dqlbfe2CqrPC99w9al2ndP5z3OHEzuF0An18zM3&s=10" alt="Shawarma">
+        <ol>
+            <li>Marinate chicken with spices.</li>
+            <li>Heat oil in a pan.</li>
+            <li>Cook the chicken well.</li>
+            <li>Warm the pita bread.</li>
+            <li>Add garlic sauce.</li>
+            <li>Add lettuce and tomato.</li>
+            <li>Place the cooked chicken.</li>
+            <li>Roll the pita tightly.</li>
+            <li>Grill for 2 minutes.</li>
+            <li>Serve hot.</li>
+        </ol>
+    </div>
+
+    <div class="col">
+        <h3>Hummus</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRqcBsP6Y0kHrVnJ2E2JN6l_Fp9nWf_RyWX3f_hjjFrda8nap-9vqI3S16FsgkxKIu5q59MFe9IjBII4yytRMWB5Codl_D92JOOHpgJQ&s=10" alt="Hummus">
+        <ol>
+            <li>Boil chickpeas until soft.</li>
+            <li>Add tahini.</li>
+            <li>Add garlic.</li>
+            <li>Add lemon juice.</li>
+            <li>Add olive oil.</li>
+            <li>Blend until smooth.</li>
+            <li>Add salt.</li>
+            <li>Mix well.</li>
+            <li>Garnish with olive oil.</li>
+            <li>Serve with pita bread.</li>
+        </ol>
+    </div>
+
+    <div class="col">
+        <h3>Falafel</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRIinGXoS-1ksion1Eyk09TkA4sb1sZTOWA0VN5DKO3tLONkay7lUpeuc3yCI0hsvsDl4PYgGIjrMFzINtNhMWjU6dke41oj9eMVcLfoOI&s=10" alt="Falafel">
+        <ol>
+            <li>Soak chickpeas overnight.</li>
+            <li>Blend with onion and herbs.</li>
+            <li>Add spices.</li>
+            <li>Shape into small balls.</li>
+            <li>Heat oil.</li>
+            <li>Deep fry until golden.</li>
+            <li>Drain excess oil.</li>
+            <li>Serve with hummus.</li>
+            <li>Add salad if desired.</li>
+            <li>Enjoy hot.</li>
+        </ol>
+    </div>
+
+    <div class="col">
+        <h3>Kabsa</h3>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQt69SjK3j35LgfM_g6obNeTwfJcG90uy8L9yQqk6htdaJ2YpgJ5oEfcFYPiDacVRuGtR7AXB_pV2pPlQbCO8PHDRqy8s0xCj9dzHxvcnE&s=10" alt="Kabsa">
+        <ol>
+            <li>Cook chicken with spices.</li>
+            <li>Add chopped onions.</li>
+            <li>Add tomatoes.</li>
+            <li>Add basmati rice.</li>
+            <li>Pour water or stock.</li>
+            <li>Cook until rice is soft.</li>
+            <li>Add raisins if desired.</li>
+            <li>Mix gently.</li>
+            <li>Garnish with nuts.</li>
+            <li>Serve hot.</li>
+        </ol>
+    </div>
+
+    <div class="col">
+        <h3>Baklava</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Baklava%281%29.png" alt="Baklava">
+        <ol>
+            <li>Layer filo pastry.</li>
+            <li>Brush each layer with butter.</li>
+            <li>Add chopped nuts.</li>
+            <li>Repeat the layers.</li>
+            <li>Cut into squares.</li>
+            <li>Bake until golden.</li>
+            <li>Pour sugar syrup.</li>
+            <li>Let it cool.</li>
+            <li>Garnish with pistachios.</li>
+            <li>Serve sweet.</li>
+        </ol>
+    </div>
+
+</div>
+
+
+
+
+
+      </section>
+      <!-- footer -->
+               <footer>
+          <h1>Keep in touch</h1>
+          <div class="footer">
+            <diV>
+              <h4>Contact</h4>
+              <p>Phone: 4545565464</p>
+              <p>Email: <a href="">cookingrecipes@gmail.com</a></p>
+              <p>website: <a href="">www.cookingrecipes.com</a></p>
+            </diV>
+            <div>
+              <h4>Follow US on</h4>
+              <p>Instragram</p>
+              <p>Facebook</p>
+              <p>Twitter</p>
+            </div>
+          </div>
+        </footer>
+
+
+</body>
+</html>

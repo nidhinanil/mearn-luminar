@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-black text-white">
+
+    <!-- Banner Section -->
+    <section class="min-h-screen bg-cover bg-center"
+        style="background-image:
+        linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+        url('https://assets.nflxext.com/ffe/siteui/vlv3/9390f6f6-cf80-4bc9-8981-9d3c32e1eeb1/web/IN-en-20250421-TRIFECTA-perspective_1e2f8b7e-4f8f-4a4d-8c4e-d7c3a0e71a9a_large.jpg');">
+
+        <nav class="flex justify-between items-center px-8 md:px-32 py-6">
+
+            <h1 class="text-red-600 text-4xl font-bold">
+                NETFLIX
+            </h1>
+
+            <div class="flex gap-3">
+
+                <select class="bg-black border border-gray-500 px-3 py-2 rounded">
+                    <option>English</option>
+                    <option>हिन्दी</option>
+                </select>
+
+                <button class="bg-red-600 px-4 py-2 rounded font-semibold">
+                    Sign In
+                </button>
+
+            </div>
+        </nav>
+
+
+        <!-- Banner  Content-->
+        <div class="flex flex-col justify-center items-center text-center px-5 min-h-[75vh]">
+
+            <h2 class="text-4xl md:text-6xl font-bold max-w-3xl">
+                Unlimited movies, TV shows and more
+            </h2>
+
+            <p class="text-xl mt-5">
+                Starts at ₹149. Cancel at any time.
+            </p>
+
+            <p class="mt-5">
+                Ready to watch? Enter your email to create or restart your membership.
+            </p>
+
+            <div class="flex flex-col md:flex-row gap-3 mt-5 w-full max-w-2xl">
+
+                <input type="email" placeholder="Email address"
+                    class="flex-1 p-4 bg-black/60 border border-gray-500 rounded">
+
+                <button class="bg-red-600 px-8 py-4 text-xl font-bold rounded">
+                    Get Started 
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Trending Section -->
+    <section class="px-8 md:px-32 py-12">
+
+        <h2 class="text-3xl font-bold mb-8">
+            Trending Now
+        </h2>
+
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-5">
+
+            <div class="bg-gray-800 rounded overflow-hidden">
+                <img src="https://placehold.co/300x400?text=Movie+1" alt="Movie" class="w-full">
+            </div>
+
+            <div class="bg-gray-800 rounded overflow-hidden">
+                <img src="https://placehold.co/300x400?text=Movie+2" alt="Movie" class="w-full">
+            </div>
+
+            <div class="bg-gray-800 rounded overflow-hidden">
+                <img src="https://placehold.co/300x400?text=Movie+3" alt="Movie" class="w-full">
+            </div>
+
+            <div class="bg-gray-800 rounded overflow-hidden">
+                <img src="https://placehold.co/300x400?text=Movie+4" alt="Movie" class="w-full">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    
+    <section class="px-8 md:px-32 py-12">
+
+        <h2 class="text-3xl font-bold mb-8">
+            More reasons to join
+        </h2>
+
+        <div class="grid md:grid-cols-4 gap-5">
+
+            <!-- Card 1 -->
+            <div class="bg-gradient-to-br from-blue-950 to-purple-950 p-6 rounded-xl min-h-52">
+                <h3 class="text-2xl font-bold">
+                    Enjoy on your TV
+                </h3>
+
+                <p class="text-gray-300 mt-4">
+                    Watch on smart TVs, PlayStation, Xbox, Chromecast,
+                    Apple TV and more.
+                </p>
+            </div>
+
+
+            <!-- Card 2 -->
+            <div class="bg-gradient-to-br from-blue-950 to-purple-950 p-6 rounded-xl min-h-52">
+                <h3 class="text-2xl font-bold">
+                    Download your shows
+                </h3>
+
+                <p class="text-gray-300 mt-4">
+                    Save your favourites easily and always have
+                    something to watch.
+                </p>
+            </div>
+
+
+            <!-- Card 3 -->
+            <div class="bg-gradient-to-br from-blue-950 to-purple-950 p-6 rounded-xl min-h-52">
+                <h3 class="text-2xl font-bold">
+                    Watch everywhere
+                </h3>
+
+                <p class="text-gray-300 mt-4">
+                    Stream unlimited movies and TV shows on your phone,
+                    tablet, laptop and TV.
+                </p>
+            </div>
+
+
+            <!-- Card 4 -->
+            <div class="bg-gradient-to-br from-blue-950 to-purple-950 p-6 rounded-xl min-h-52">
+                <h3 class="text-2xl font-bold">
+                    Create profiles for kids
+                </h3>
+
+                <p class="text-gray-300 mt-4">
+                    Send kids on adventures with their favourite
+                    characters in a space made just for them.
+                </p>
+            </div>
+n
+        </div>
+
+    </section>
+
+
+    <!-- FAQ Section -->
+    <section class="px-8 md:px-32 py-12">
+
+        <h2 class="text-3xl font-bold mb-8">
+            Frequently Asked Questions
+        </h2>
+
+        <div class="space-y-3">
+
+            <div class="bg-gray-800 p-6 text-xl">
+                What is Netflix? <span class="float-right">+</span>
+            </div>
+
+            <div class="bg-gray-800 p-6 text-xl">
+                How much does Netflix cost? <span class="float-right">+</span>
+            </div>
+
+            <div class="bg-gray-800 p-6 text-xl">
+                Where can I watch? <span class="float-right">+</span>
+            </div>
+
+            <div class="bg-gray-800 p-6 text-xl">
+                How do I cancel? <span class="float-right">+</span>
+            </div>
+
+            <div class="bg-gray-800 p-6 text-xl">
+                What can I watch on Netflix? <span class="float-right">+</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="px-8 md:px-32 py-12 text-gray-400">
+
+        <p class="mb-8">
+            Questions? Call 000-800-919-1743
+        </p>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-5 underline">
+
+            <a href="#">FAQ</a>
+            <a href="#">Help Centre</a>
+            <a href="#">Account</a>
+            <a href="#">Media Centre</a>
+
+            <a href="#">Investor Relations</a>
+            <a href="#">Jobs</a>
+            <a href="#">Ways to Watch</a>
+            <a href="#">Terms of Use</a>
+
+            <a href="#">Privacy</a>
+            <a href="#">Cookie Preferences</a>
+            <a href="#">Corporate Information</a>
+            <a href="#">Contact Us</a>
+
+        </div>
+
+        <p class="mt-10">
+            Netflix India
+        </p>
+
+    </footer>
+
+</body>
+
+</html>

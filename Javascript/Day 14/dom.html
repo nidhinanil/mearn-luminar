@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+
+<body>
+    <h1 id="head">DOM MANIPULATION</h1>
+    <ul>
+        <li class="cls">document.getElementById()</li>
+        <li>document.getElementsByClassName()</li>
+        <li>document.getElementsByTagName()</li>
+        <li>document.querySelector()</li>
+        <li>document.querySelectorAll()</li>
+    </ul>
+
+
+    <button id="btn" onclick="menuBtn()">Submit</button>
+
+    <script>
+        //document.getElementById()
+        const documentId = document.getElementById('head');
+        console.log(documentId);
+        documentId.style.color = "red"
+
+        // // documents.getElementsByClassname
+        // const documentCls = document.getElementsByClassName('cls');
+        // console.log(documentCls);
+
+
+        // //html collection into array
+        // console.log(Array.from(documentCls));
+        // console.log(Array.from(documentCls).map(item=>item.style.color="blue"));
+
+        //document.getElementsByTagName()
+        const documentTag = document.getElementsByTagName('li');
+        console.log(documentTag);
+
+        //html collection into array
+        console.log([...documentTag]);
+        console.log([...documentTag].map(item => item.style.color = "blue"));
+
+        //document.querySelector();
+        const query = document.querySelector('li')
+        console.log(query);
+
+        //document.querySelector();
+        const queryId = document.querySelector('#head')
+        console.log(queryId);
+
+        //document.querySelectorAll();
+        const queryAll = document.querySelectorAll('li')
+        console.log(queryAll);
+
+
+        //document.querySelectorAll();
+        const queryCls = document.querySelectorAll('.cls')
+        console.log(queryCls);
+
+
+        // function Menubtn() {
+        //     alert("Welcome to Luminar")
+        // }
+
+        //button
+        
+        const queryBtn = document.querySelector('#btn')
+        console.log(queryBtn);
+
+        function menuBtn(){
+            alert("welcome to luminar");
+
+        }
+
+
+
+    </script>
+</body>
+
+</html>

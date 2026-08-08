@@ -1,0 +1,53 @@
+/* Universal Selctor */
+*{
+    background-color: rgb(88, 156, 216);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+/* Tag slector */
+h2{
+  color: rgb(26, 26, 203);
+  text-align: center;
+  font-style: italic;
+}
+
+/* Id selector */
+#head{
+    color: brown;
+    text-decoration: underline;
+}
+
+/* class selector */
+.cls{
+    color: blueviolet;
+    background-color: rgb(147, 98, 98);
+    
+}
+
+/* tag */
+li{
+    color: aliceblue;
+}
+
+/* Grouping selector */
+h3,h4,h5,h6
+{
+    color: chartreuse;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+
+/* Pseudoclass selector */
+h1:hover{
+
+    text-decoration: underline;
+    color: aliceblue;
+    font-family:
+}
+
+/* Pseudoelement selector */
+p::first-line{
+    color: brown;
+    background-color: beige;
+    font-weight:bolder;
+}

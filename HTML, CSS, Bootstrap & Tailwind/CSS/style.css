@@ -1,0 +1,24 @@
+div
+{
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSQ1ipeQbFseUM_GzxwMoQj45w9HtAnu4eu5w&s');
+    background-size: cover;
+    background-position: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Id Selector */
+#lyrm{
+    background-color: rgb(0, 213, 255);
+}
+
+/* Class Selector */
+.theta{
+    color: rgb(20, 220, 83);
+    background-color: rgb(9, 13, 13);
+    border: 5px dotted yellowgreen;
+}
+span{
+    font-size: larger;
+    color: brown;
+    font-style: oblique;
+}

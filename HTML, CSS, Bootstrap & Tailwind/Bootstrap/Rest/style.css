@@ -1,0 +1,49 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Google Sans", sans-serif;
+   
+
+header {
+    background-color: #2E7D32;
+    color: #cdb372;
+    padding: 20px;
+    height: 80px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+ul li a {
+    color: #c4b691;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+ul li a:hover {
+    text-shadow: 2px 4px 6px rgb(255, 255, 255);
+}
+
+
+ul li {
+    display: inline;
+    margin: 5px;
+    padding: 5px;
+}
+
+.menu{
+    display: flex;
+}
+
+.gallery{
+    display: flex;
+    justify-content: space-around;
+}
+

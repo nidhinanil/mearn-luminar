@@ -1,0 +1,125 @@
+*{
+    margin: 0;
+    padding: 0;
+     /* box-sizing: border-box; */
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
+header{
+    background-color: burlywood;
+    color: aqua;
+    text-align: center;
+    padding: 5px;
+    height: 50px;
+}
+
+nav{
+    background-color: rgb(177, 111, 111);
+    padding: 5px;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+main{
+    background-color: rgb(234, 176, 67);
+    height: 500px;
+    padding: 10px;
+}
+
+main h2{
+    text-align: center;
+}
+
+main p{
+    text-align: justify;
+}
+
+.row{
+    height: 500px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.col{
+    background-color:  cadetblue;
+    padding: 10px;
+    width: 250px;
+    height: 300px;
+    margin: 20px;
+}
+
+.col h3{
+       margin-top: 20px;
+}
+
+.col p{
+    padding: ;
+    text-align: justify;
+}
+
+footer{
+    background-color: aquamarine;
+    text-align: center;
+    height: 150px;
+
+}
+
+@media screen and (max-width:500px) {
+    *{
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    
+    header{
+    background-color: burlywood;
+    color: aqua;
+    text-align: center;
+    padding: 5px;
+    width: 500px;
+}
+
+nav{
+    height: auto;
+    background-color: rgb(177, 111, 111);
+    width: 500px;
+}
+
+
+main{
+    background-color: rgb(234, 176, 67);
+    width: 500px;
+    height: auto;
+    text-align: justify;
+}
+
+.row{
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    width: 400px;
+}
+
+.col{
+    background-color:  cadetblue;
+    padding: 10px;
+    width: 300px;
+    height: auto;
+    padding: 10px;
+}
+
+
+footer{
+    text-align: center;
+    width:auto;
+}
+     */
+}
+
+@media screen and (max-width:200px)
+{
+    
+}
